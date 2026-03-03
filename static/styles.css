@@ -1,0 +1,99 @@
+html, body {
+	font-family: monospace;
+	margin: 0;
+    transition: 2s;
+}
+
+.header {
+    position: sticky;
+    width: 96%;
+    height: 8%;
+    background-color: black;
+    color: white;
+    text-align: center;
+    border-bottom: solid rebeccapurple 5px;
+    margin: 0;
+    padding: 2%;
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.menu {
+    padding-top: 2%;
+    width: 25px;
+    margin: auto;
+}
+
+.navigation {
+    position: fixed;
+    height: 98%;
+    width: 94%;
+    top: 0;
+    left: 0;
+    display: none;
+}
+
+.navigation, .terminal {
+    background-color: black;
+    padding: 3%;
+    padding-top: 5%;
+    line-height: 1.5;
+    font-size: 75px;
+    overflow-x: auto;
+}
+
+.terminal {
+    height: 81%;
+    width: 92%;
+    margin: 1%;
+}
+
+.navigation a, .navigation p, .terminal a, .terminal p {
+    text-decoration: none;
+    animation: 
+        typing 0.75s steps(40, end),
+        blink-caret 5s step-end infinite;
+    display: block;
+    white-space: nowrap;
+    animation-fill-mode: backwards;
+    animation-delay: calc(var(--index, 0) * 0.75s);
+    margin: 0;
+}
+
+Gray {
+    color: gray;
+}
+
+Green {
+    color: mediumseagreen;
+    display: none;
+}
+
+Purple {
+    color: rebeccapurple;
+}
+
+White {
+    color: white;
+}
+
+Red {
+    color: red;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@media (min-width:1200px) {
+    .navigation a:hover White, .navigation a:hover Red, .terminal a:hover White{
+        text-decoration: underline;
+    }
+
+    Green {
+        display: inline;
+    }
+}

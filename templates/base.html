@@ -1,0 +1,30 @@
+<!DOCTYPE "html">
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="header">
+        <h1>taylor.2317</h1>
+        <div class="menu" onclick="menu()">
+            <hr><hr><hr>
+        </div>
+    </div>
+
+    <div class="navigation">
+        <a href="/"><Gray>></navGray> <Green>taylor.2317@Navigation:</Green> <Purple>cd</Purple> <White>Home</White></a>
+        <a href="/about"><Gray>></navGray> <Green>taylor.2317@Navigation:</Green> <Purple>cd</Purple> <White>About</White></a>
+        <a href="/contact"><Gray>></navGray> <Green>taylor.2317@Navigation:</Green> <Purple>cd</Purple> <White>Contact</White></a>
+        <p><Gray>></navGray></p>
+        <a href="#" onclick="menu()"><Gray>></navGray> <Green>taylor.2317@Navigation:</Green> <Red>Close.exe</Red></a>
+    </div>
+
+    {% block content %}
+    {% endblock %}
+
+</body>
+
+<script src="/static/menu.js"></script>
+</html>
